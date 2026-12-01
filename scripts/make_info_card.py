@@ -47,7 +47,7 @@ HOST = "aqib"   # shown as  aqib@github  in the header
 
 ROWS = [
     ("host",),
-    ("kv", "Now", "Co-Founder & CEO @ AScode Tech"),
+    ("kv", "Now", "Developer @ AScode Tech"),
     ("kv", "Edu", "BSCS, Univ. of Central Punjab"),
     ("kv", "Focus", "Web/app dev, automation, AI"),
     ("gap",),
